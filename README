@@ -1,0 +1,60 @@
+CRM Bastos Restaurante By: Jose Pablo Osorno Chavarria en Proyecto universitario
+
+Sistema web de gestión y panel de control desarrollado para Bastos Restaurante.
+Está pensado para administrar clientes frecuentes, tarjetas VIP, registro de ventas
+y llevar el control de las ganancias desde un solo lugar.
+
+Qué incluye
+
+- Panel principal (MenuPrincipal.html)
+  Dashboard con fecha y hora en tiempo real, métricas de clientes nuevos,
+  cumpleaños próximos, clientes frecuentes y ganancias (del día, semana y mes
+  en colones). Incluye modales de detalle y un gráfico interactivo de ganancias
+  con filtros por periodo.
+
+- Gestión de clientes (RegistrarClientes.html)
+  Módulo interno para registrar y administrar los datos de los clientes VIP.
+
+- Registro externo (RegistroClienteExterno.html)
+  Formulario pensado para que los propios clientes puedan registrarse de forma externa.
+
+- Sistema de tarjetas VIP (tarjetas.html)
+  Apartado para gestionar las tarjetas de fidelidad y clientes VIP del restaurante.
+
+- Historial de ventas (HistorialVentas.html)
+  Consulta del registro de ventas realizadas.
+
+- Página informativa (informativa.html)
+  Vista general con información del sistema o del restaurante.
+
+- Documentación integrada (manualUsuario.html y manualTecnico.html)
+  Manuales accesibles directamente desde el menú lateral para consulta de usuarios
+  y mantenimiento técnico.
+
+Estructura principal
+
+- MenuPrincipal.html: vista principal del panel de control, navegación y modales.
+- RegistrarClientes.html: gestión interna de clientes VIP.
+- RegistroClienteExterno.html: formulario de registro para clientes externos.
+- tarjetas.html: módulo del sistema de tarjetas VIP.
+- HistorialVentas.html: consulta del historial de ventas.
+- informativa.html: página informativa.
+- manualUsuario.html: manual de usuario.
+- manualTecnico.html: manual técnico.
+- css/, js/ e img/: hojas de estilo, scripts de lógica y recursos gráficos.
+
+Tecnologías
+
+- HTML5 y CSS3
+- JavaScript (Vanilla)
+- Chart.js (gráficos estadísticos)
+- Font Awesome y Google Fonts (Poppins)
+
+Cómo usarlo
+
+1. Clona el repositorio:
+   git clone https://github.com/tu-usuario/tu-repositorio.git
+
+2. Abre el proyecto en tu entorno local (por ejemplo, con Live Server en VS Code
+   o el servidor local que utilice tu backend) y accede a MenuPrincipal.html o a
+   la vista de inicio correspondiente.
